@@ -31,7 +31,7 @@ Browse the interactive copy-ready versions on **[hunarlab.com/templates](https:/
 - **[Free Video Production Scope of Work Template](templates/scope-of-work-video-production.md)** — Lock down runtime, aspect ratios, music licensing, rough/fine cut revision rounds, and raw-footage policies before starting a video project. ([web page](https://hunarlab.com/templates/scope-of-work-video-production/))
 - **[Free Project Offboarding & Handoff Checklist](templates/project-offboarding-checklist-template.md)** — Close out client projects cleanly: confirm final payment, transfer files safely, revoke access, archive actual hours, and capture scope learnings. ([web page](https://hunarlab.com/templates/project-offboarding-checklist-template/))
 
-## Free Calculators & Tools (No Email Gate)
+## Free Calculators & Tools (13 Live — No Email Gate)
 - [US Consulting Hourly Rate Calculator (USD)](https://hunarlab.com/tools/us-consulting-rate-calculator)
 - [UK Consulting Day & Hourly Rate Calculator (GBP)](https://hunarlab.com/tools/uk-consulting-rate-calculator)
 - [Canada Consulting Hourly & Day Rate Calculator (CAD)](https://hunarlab.com/tools/canada-consulting-rate-calculator)
@@ -44,8 +44,26 @@ Browse the interactive copy-ready versions on **[hunarlab.com/templates](https:/
 
 ## Pillar Guides, Glossary & Comparisons
 - [5 Business, Pricing & AI Workflow Pillar Guides](https://hunarlab.com/guides/)
-- [30-Term Business, Scope & Pricing Glossary](https://hunarlab.com/glossary/)
-- [Side-by-Side Pricing & Workflow Comparisons](https://hunarlab.com/compare/)
+- [50-Term Business, Scope & Pricing Glossary](https://hunarlab.com/glossary/)
+- [64 Practical Blog Guides, Scripts & Checklists](https://hunarlab.com/blog/)
+- [10 Side-by-Side Pricing & Workflow Comparisons](https://hunarlab.com/compare/)
+
+## 12 Free Playbook Sample Chapters (Chapter 1 — PDF)
+
+| Role Playbook | Site Page | Free Download (Gumroad) |
+| :--- | :--- | :--- |
+| Designers | [Read overview](https://hunarlab.com/products/designers-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/designers-playbook-free-chapter) |
+| Product Managers | [Read overview](https://hunarlab.com/products/product-managers-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/product-managers-playbook-free-chapter) |
+| Solopreneurs | [Read overview](https://hunarlab.com/products/solopreneurs-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/solopreneurs-playbook-free-chapter) |
+| Project Managers | [Read overview](https://hunarlab.com/products/project-managers-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/project-managers-playbook-free-chapter) |
+| Data Analysts | [Read overview](https://hunarlab.com/products/data-analysts-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/data-analysts-playbook-free-chapter) |
+| L&D & Corporate Trainers | [Read overview](https://hunarlab.com/products/ld-and-corporate-trainers-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/ld-and-corporate-trainers-playbook-free-chapter) |
+| First-Time Managers | [Read overview](https://hunarlab.com/products/first-time-managers-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/first-time-managers-playbook-free-chapter) |
+| Management Consultants | [Read overview](https://hunarlab.com/products/management-consultants-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/management-consultants-playbook-free-chapter) |
+| Software Engineers | [Read overview](https://hunarlab.com/products/software-engineers-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/software-engineers-playbook-free-chapter) |
+| Customer Success Managers | [Read overview](https://hunarlab.com/products/customer-success-managers-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/customer-success-managers-playbook-free-chapter) |
+| FP&A Professionals | [Read overview](https://hunarlab.com/products/fpa-professionals-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/fpa-professionals-playbook-free-chapter) |
+| Technical Writers & Docs Leads | [Read overview](https://hunarlab.com/products/technical-writers-and-docs-leads-playbook-free-chapter) | [Download free](https://hunarlabcom.gumroad.com/l/technical-writers-and-docs-leads-playbook-free-chapter) |
 
 ## Need Full Excel Workbooks & Playbooks?
 - [Agency Project Pricing & Scope Control Kit ($9 USD)](https://hunarlabcom.gumroad.com/l/agency-project-pricing-scope-kit)
@@ -53,4 +71,8 @@ Browse the interactive copy-ready versions on **[hunarlab.com/templates](https:/
 - [3-Book Founder Bundle ($69 USD — save $18)](https://hunarlab.com/bundles/3-book-founder-bundle)
 
 ## License
-Templates in this repository are released under the [MIT License](LICENSE). Use, adapt, and share freely with attribution appreciated. Playbooks, Excel workbooks, and HunarLab branding remain © HunarLab.
+Unless noted otherwise, the templates in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You can use, adapt, and share them, including for paid client work. If you share or republish them, credit HunarLab, link to [hunarlab.com/templates](https://hunarlab.com/templates/) and the license, and note any changes.
+
+Playbooks, Excel workbooks, and HunarLab branding are not covered by this license and remain © 2026 HunarLab.
+
+These templates are operational guides, not legal or tax advice. Have a qualified professional review any agreement before you rely on it.
