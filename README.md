@@ -67,6 +67,7 @@ Browse the interactive copy-ready versions on **[hunarlab.com/templates](https:/
 
 ## Need Full Excel Workbooks & Playbooks?
 - [Agency Project Pricing & Scope Control Kit ($9 USD)](https://hunarlabcom.gumroad.com/l/agency-project-pricing-scope-kit)
+- [All-in-One Agency Pricing & Scope Vault ($39 USD — 21 Excel toolkits + handbook)](https://hunarlabcom.gumroad.com/l/agency-pricing-scope-vault)
 - [Practical Playbooks ($29 USD each — 12 roles)](https://hunarlab.com/series/practical-playbooks)
 - [3-Book Founder Bundle ($69 USD — save $18)](https://hunarlab.com/bundles/3-book-founder-bundle)
 
